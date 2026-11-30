@@ -17,7 +17,7 @@ package org.eclipse.keypop.card
  *
  * @since 3.0.0
  */
-public class ApduExchangeDurationExceededException(
+public open class ApduExchangeDurationExceededException(
     message: String,
     /** @since 3.0.0 */
     public val cardResponse: CardResponse?,

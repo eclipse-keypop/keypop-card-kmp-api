@@ -17,5 +17,5 @@ package org.eclipse.keypop.card
  *
  * @since 3.0.0
  */
-public class ParseException(message: String, cause: Throwable? = null) :
+public open class ParseException(message: String, cause: Throwable? = null) :
     RuntimeException(message, cause)

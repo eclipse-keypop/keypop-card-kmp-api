@@ -17,7 +17,7 @@ package org.eclipse.keypop.card
  *
  * @since 3.0.0
  */
-public class UnexpectedStatusWordException(
+public open class UnexpectedStatusWordException(
     message: String,
     /** @since 3.0.0 */
     public val cardResponse: CardResponse?,

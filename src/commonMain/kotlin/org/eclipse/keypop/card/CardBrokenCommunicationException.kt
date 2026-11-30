@@ -17,7 +17,7 @@ package org.eclipse.keypop.card
  *
  * @since 3.0.0
  */
-public class CardBrokenCommunicationException(
+public open class CardBrokenCommunicationException(
     message: String,
     /** @since 3.0.0 */
     public val cardResponse: CardResponse?,

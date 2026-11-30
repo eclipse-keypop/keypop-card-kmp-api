@@ -161,6 +161,11 @@ The module is compiled with `explicitApi()`: every public declaration states its
 Keep all code in `commonMain` -- this API carries no platform-specific behaviour, and a platform source set would
 be a design change, not an implementation detail.
 
+Error types are declared `open`. A Kotlin class is final by default, but the specifications of this family
+specialise each other's errors -- the Terminal Storage Card API derives its own from those of the Terminal
+Reader API -- and the Java transcription has always allowed it. A final error type would therefore make the
+transcription narrower than the specification it transcribes.
+
 ## Eclipse Contributor Agreement
 
 In order to be able to contribute to Eclipse Foundation projects you must electronically sign the Eclipse Contributor
