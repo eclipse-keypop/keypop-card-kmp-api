@@ -1,2 +1,46 @@
-# keypop-card-kmp-api
-Eclipse Keypop project repository containing a Kotlin Multiplatform implementation of the 'Card API' standardized by the Calypso Networks association for ticketing terminal processing smart card
+# Keypop Card KMP API
+
+## Overview
+
+This repository contains a **Kotlin Multiplatform** implementation aligned with the **Terminal Card API**
+specification proposed by the [Calypso Networks Association](https://www.calypsonet.org). This API is the one a
+card extension speaks: it carries the APDU requests and responses exchanged with a card, and the contracts
+through which an extension plugs into the selection machinery.
+
+It is a transcription, not a design: the specification is the reference, and the documentation of each type links to
+the definition that governs it rather than restating it.
+
+## Documentation & Contribution Guide
+
+The full documentation, including the **user guide**, **download information** and **contribution guide**, is available
+on the Keypop website [keypop.org](https://keypop.org/).
+
+The conventions of this repository are described in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## API documentation
+
+API KDoc is available [here](https://docs.keypop.org/keypop-card-kmp-api).
+
+The specification this API transcribes is available
+[here](https://docs.terminal-api.calypsonet.org/card/latest-3.0/).
+
+## About the source code
+
+The code is built with **Gradle** and lives entirely in the `commonMain` source set: this API carries no
+platform-specific behaviour.
+
+| Platform | Artifact | Notes |
+|---|---|---|
+| JVM | `.jar` | compliant with **Java 1.8**, in order to address a wide range of applications, Android included |
+| iOS | `.klib` | `iosArm64`, `iosSimulatorArm64`, `iosX64` |
+
+No Android archive is published: the API carries no resource, manifest nor platform code, so an Android consumer
+resolves the JVM artifact. Native desktop platforms are out of scope, being served by dedicated Rust libraries.
+
+This library and the specification are synchronised on the **MAJOR.MINOR** version only, each side advancing its own
+patch level.
+
+## Continuous Integration
+
+This project uses **GitHub Actions** for continuous integration. Every push and pull request triggers automated builds
+and checks to ensure code quality and maintain compatibility with the defined specifications.
