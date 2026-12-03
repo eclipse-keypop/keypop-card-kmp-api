@@ -21,5 +21,5 @@ public data class CardRequest(
     /** @since 3.0.0 */
     val apduRequests: List<ApduRequest>,
     /** @since 3.0.0 */
-    val stopOnUnsuccessfulStatusWord: Boolean
+    val shouldStopOnUnsuccessfulStatusWord: Boolean
 )
