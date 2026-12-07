@@ -19,10 +19,10 @@ package org.eclipse.keypop.card.spi
  */
 public interface CardSelectionExtensionSpi {
   /**
-   * [Normative definition -- Terminal Card API 3.0, Get Card Selection
-   * Request](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#op_CardSelectionExtensionSpi_getCardSelectionRequest)
+   * [Normative definition -- Terminal Card API 3.0,
+   * `cardSelectionRequest`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#prop_CardSelectionExtensionSpi_cardSelectionRequest)
    *
    * @since 3.0.0
    */
-  public fun getCardSelectionRequest(): CardSelectionRequest
+  public val cardSelectionRequest: CardSelectionRequest
 }

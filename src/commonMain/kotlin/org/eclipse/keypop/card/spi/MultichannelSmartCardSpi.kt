@@ -19,10 +19,10 @@ package org.eclipse.keypop.card.spi
  */
 public interface MultichannelSmartCardSpi : IsoSmartCardSpi {
   /**
-   * [Normative definition -- Terminal Card API 3.0, Get
-   * Channel](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#op_MultichannelSmartCardSpi_getChannel)
+   * [Normative definition -- Terminal Card API 3.0,
+   * `channel`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#prop_MultichannelSmartCardSpi_channel)
    *
    * @since 3.0.0
    */
-  public fun getChannel(): Int
+  public val channel: Int
 }
