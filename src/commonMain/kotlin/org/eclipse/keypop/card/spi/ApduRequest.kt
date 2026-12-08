@@ -23,28 +23,28 @@ public data class ApduRequest
 @JvmOverloads
 constructor(
     /**
-     * [Normative definition -- Terminal Card API 3.0,
+     * [Normative definition -- Terminal Card API 3.0, APDU Request, row
      * `apdu`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_ApduRequest)
      *
      * @since 3.0.0
      */
     val apdu: ByteArray,
     /**
-     * [Normative definition -- Terminal Card API 3.0,
+     * [Normative definition -- Terminal Card API 3.0, APDU Request, row
      * `successfulStatusWords`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_ApduRequest)
      *
      * @since 3.0.0
      */
     val successfulStatusWords: Set<Int> = setOf(0x9000),
     /**
-     * [Normative definition -- Terminal Card API 3.0,
+     * [Normative definition -- Terminal Card API 3.0, APDU Request, row
      * `info`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_ApduRequest)
      *
      * @since 3.0.0
      */
     val info: String? = null,
     /**
-     * [Normative definition -- Terminal Card API 3.0,
+     * [Normative definition -- Terminal Card API 3.0, APDU Request, row
      * `apduExchangeMaxDurationUs`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_ApduRequest)
      *
      * @since 3.0.0

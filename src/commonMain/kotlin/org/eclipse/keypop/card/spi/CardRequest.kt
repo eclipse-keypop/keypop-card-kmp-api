@@ -21,14 +21,14 @@ import kotlin.jvm.JvmName
  */
 public data class CardRequest(
     /**
-     * [Normative definition -- Terminal Card API 3.0,
+     * [Normative definition -- Terminal Card API 3.0, Card Request, row
      * `apduRequests`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_CardRequest)
      *
      * @since 3.0.0
      */
     val apduRequests: List<ApduRequest>,
     /**
-     * [Normative definition -- Terminal Card API 3.0,
+     * [Normative definition -- Terminal Card API 3.0, Card Request, row
      * `shouldStopOnUnsuccessfulStatusWord`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_CardRequest)
      *
      * @since 3.0.0

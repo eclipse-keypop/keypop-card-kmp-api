@@ -19,14 +19,14 @@ package org.eclipse.keypop.card
  */
 public data class ApduResponse(
     /**
-     * [Normative definition -- Terminal Card API 3.0,
+     * [Normative definition -- Terminal Card API 3.0, APDU Response, row
      * `apdu`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_ApduResponse)
      *
      * @since 3.0.0
      */
     val apdu: ByteArray,
     /**
-     * [Normative definition -- Terminal Card API 3.0,
+     * [Normative definition -- Terminal Card API 3.0, APDU Response, row
      * `apduExchangeDurationUs`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_ApduResponse)
      *
      * @since 3.0.0

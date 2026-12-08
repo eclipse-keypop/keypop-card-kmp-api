@@ -19,7 +19,7 @@ package org.eclipse.keypop.card
  */
 public object CardApiProperties {
   /**
-   * [Normative definition -- Terminal Card API 3.0,
+   * [Normative definition -- Terminal Card API 3.0, Card API Properties, row
    * `VERSION`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_CardApiProperties)
    *
    * @since 3.0.0

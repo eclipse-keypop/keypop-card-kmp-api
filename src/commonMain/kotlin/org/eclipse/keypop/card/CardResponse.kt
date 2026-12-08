@@ -19,7 +19,7 @@ package org.eclipse.keypop.card
  */
 public data class CardResponse(
     /**
-     * [Normative definition -- Terminal Card API 3.0,
+     * [Normative definition -- Terminal Card API 3.0, Card Response, row
      * `apduResponses`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_CardResponse)
      *
      * @since 3.0.0

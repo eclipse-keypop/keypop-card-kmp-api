@@ -21,35 +21,35 @@ import kotlin.jvm.JvmName
  */
 public data class CardSelectionResponse(
     /**
-     * [Normative definition -- Terminal Card API 3.0,
+     * [Normative definition -- Terminal Card API 3.0, Card Selection Response, row
      * `channel`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_CardSelectionResponse)
      *
      * @since 3.0.0
      */
     val channel: Int,
     /**
-     * [Normative definition -- Terminal Card API 3.0,
+     * [Normative definition -- Terminal Card API 3.0, Card Selection Response, row
      * `powerOnData`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_CardSelectionResponse)
      *
      * @since 3.0.0
      */
     val powerOnData: String?,
     /**
-     * [Normative definition -- Terminal Card API 3.0,
+     * [Normative definition -- Terminal Card API 3.0, Card Selection Response, row
      * `selectApplicationResponse`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_CardSelectionResponse)
      *
      * @since 3.0.0
      */
     val selectApplicationResponse: ApduResponse?,
     /**
-     * [Normative definition -- Terminal Card API 3.0,
+     * [Normative definition -- Terminal Card API 3.0, Card Selection Response, row
      * `hasMatched`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_CardSelectionResponse)
      *
      * @since 3.0.0
      */
     @get:JvmName("hasMatched") val hasMatched: Boolean,
     /**
-     * [Normative definition -- Terminal Card API 3.0,
+     * [Normative definition -- Terminal Card API 3.0, Card Selection Response, row
      * `cardResponse`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_CardSelectionResponse)
      *
      * @since 3.0.0
