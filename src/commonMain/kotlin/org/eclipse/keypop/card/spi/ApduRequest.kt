@@ -11,13 +11,17 @@
  ************************************************************************************** */
 package org.eclipse.keypop.card.spi
 
+import kotlin.jvm.JvmOverloads
+
 /**
  * [Normative definition -- Terminal Card API 3.0, APDU
  * Request](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_ApduRequest)
  *
  * @since 3.0.0
  */
-public data class ApduRequest(
+public data class ApduRequest
+@JvmOverloads
+constructor(
     /** @since 3.0.0 */
     val apdu: ByteArray,
     /** @since 3.0.0 */

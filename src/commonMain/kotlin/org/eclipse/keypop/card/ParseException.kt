@@ -11,11 +11,14 @@
  ************************************************************************************** */
 package org.eclipse.keypop.card
 
+import kotlin.jvm.JvmOverloads
+
 /**
  * [Normative definition -- Terminal Card API 3.0,
  * Parse](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_Parse)
  *
  * @since 3.0.0
  */
-public open class ParseException(message: String, cause: Throwable? = null) :
-    RuntimeException(message, cause)
+public open class ParseException
+@JvmOverloads
+constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)

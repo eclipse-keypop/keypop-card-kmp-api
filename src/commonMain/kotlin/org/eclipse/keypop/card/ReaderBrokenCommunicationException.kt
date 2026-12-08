@@ -11,13 +11,17 @@
  ************************************************************************************** */
 package org.eclipse.keypop.card
 
+import kotlin.jvm.JvmOverloads
+
 /**
  * [Normative definition -- Terminal Card API 3.0, Reader Broken
  * Communication](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_ReaderBrokenCommunication)
  *
  * @since 3.0.0
  */
-public open class ReaderBrokenCommunicationException(
+public open class ReaderBrokenCommunicationException
+@JvmOverloads
+constructor(
     message: String,
     /** @since 3.0.0 */
     public val cardResponse: CardResponse?,

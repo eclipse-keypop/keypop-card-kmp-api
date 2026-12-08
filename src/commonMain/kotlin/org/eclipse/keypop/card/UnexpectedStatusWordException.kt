@@ -11,13 +11,17 @@
  ************************************************************************************** */
 package org.eclipse.keypop.card
 
+import kotlin.jvm.JvmOverloads
+
 /**
  * [Normative definition -- Terminal Card API 3.0, Unexpected Status
  * Word](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_UnexpectedStatusWord)
  *
  * @since 3.0.0
  */
-public open class UnexpectedStatusWordException(
+public open class UnexpectedStatusWordException
+@JvmOverloads
+constructor(
     message: String,
     /** @since 3.0.0 */
     public val cardResponse: CardResponse?,

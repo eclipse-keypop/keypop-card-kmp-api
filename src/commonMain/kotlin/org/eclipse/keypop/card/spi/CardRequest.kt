@@ -11,6 +11,8 @@
  ************************************************************************************** */
 package org.eclipse.keypop.card.spi
 
+import kotlin.jvm.JvmName
+
 /**
  * [Normative definition -- Terminal Card API 3.0, Card
  * Request](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_CardRequest)
@@ -21,5 +23,6 @@ public data class CardRequest(
     /** @since 3.0.0 */
     val apduRequests: List<ApduRequest>,
     /** @since 3.0.0 */
+    @get:JvmName("shouldStopOnUnsuccessfulStatusWord")
     val shouldStopOnUnsuccessfulStatusWord: Boolean
 )

@@ -11,6 +11,8 @@
  ************************************************************************************** */
 package org.eclipse.keypop.card
 
+import kotlin.jvm.JvmName
+
 /**
  * [Normative definition -- Terminal Card API 3.0, Card Selection
  * Response](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_CardSelectionResponse)
@@ -25,7 +27,7 @@ public data class CardSelectionResponse(
     /** @since 3.0.0 */
     val selectApplicationResponse: ApduResponse?,
     /** @since 3.0.0 */
-    val hasMatched: Boolean,
+    @get:JvmName("hasMatched") val hasMatched: Boolean,
     /** @since 3.0.0 */
     val cardResponse: CardResponse?
 )
