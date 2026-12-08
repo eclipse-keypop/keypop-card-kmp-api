@@ -22,13 +22,33 @@ import kotlin.jvm.JvmOverloads
 public data class ApduRequest
 @JvmOverloads
 constructor(
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Card API 3.0,
+     * `apdu`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_ApduRequest)
+     *
+     * @since 3.0.0
+     */
     val apdu: ByteArray,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Card API 3.0,
+     * `successfulStatusWords`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_ApduRequest)
+     *
+     * @since 3.0.0
+     */
     val successfulStatusWords: Set<Int> = setOf(0x9000),
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Card API 3.0,
+     * `info`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_ApduRequest)
+     *
+     * @since 3.0.0
+     */
     val info: String? = null,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Card API 3.0,
+     * `apduExchangeMaxDurationUs`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_ApduRequest)
+     *
+     * @since 3.0.0
+     */
     val apduExchangeMaxDurationUs: Long? = null
 ) {
 

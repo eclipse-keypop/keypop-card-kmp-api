@@ -18,6 +18,11 @@ package org.eclipse.keypop.card
  * @since 3.0.0
  */
 public data class CardResponse(
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Card API 3.0,
+     * `apduResponses`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_CardResponse)
+     *
+     * @since 3.0.0
+     */
     val apduResponses: List<ApduResponse>
 )

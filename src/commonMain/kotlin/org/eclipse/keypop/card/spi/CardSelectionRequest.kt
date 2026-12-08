@@ -22,8 +22,18 @@ import kotlin.jvm.JvmOverloads
 public data class CardSelectionRequest
 @JvmOverloads
 constructor(
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Card API 3.0,
+     * `successfulSelectionStatusWords`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_CardSelectionRequest)
+     *
+     * @since 3.0.0
+     */
     val successfulSelectionStatusWords: Set<Int> = setOf(0x9000),
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Card API 3.0,
+     * `cardRequest`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_CardSelectionRequest)
+     *
+     * @since 3.0.0
+     */
     val cardRequest: CardRequest? = null
 )

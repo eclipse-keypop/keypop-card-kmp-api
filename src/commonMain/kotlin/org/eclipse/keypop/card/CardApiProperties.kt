@@ -18,6 +18,11 @@ package org.eclipse.keypop.card
  * @since 3.0.0
  */
 public object CardApiProperties {
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Card API 3.0,
+   * `VERSION`](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_CardApiProperties)
+   *
+   * @since 3.0.0
+   */
   public const val VERSION: String = "3.0"
 }
