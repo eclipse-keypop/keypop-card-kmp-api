@@ -26,34 +26,34 @@ public interface ProxyReaderApi {
    * [Normative definition -- Terminal Card API 3.0, Transmit Card
    * Request](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#op_ProxyReaderApi_transmitCardRequest)
    *
-   * @throws ApduExchangeDurationExceededException
-   * @throws CardBrokenCommunicationException
-   * @throws ReaderBrokenCommunicationException
-   * @throws UnexpectedStatusWordException
+   * @throws InternalApduExchangeDurationExceededException
+   * @throws InternalCardCommunicationException
+   * @throws InternalReaderCommunicationException
+   * @throws InternalUnexpectedStatusWordException
    * @since 3.0.0
    */
   @Throws(
-      ApduExchangeDurationExceededException::class,
-      CardBrokenCommunicationException::class,
-      ReaderBrokenCommunicationException::class,
-      UnexpectedStatusWordException::class)
+      InternalApduExchangeDurationExceededException::class,
+      InternalCardCommunicationException::class,
+      InternalReaderCommunicationException::class,
+      InternalUnexpectedStatusWordException::class)
   public fun transmitCardRequest(cardRequest: CardRequest, smartCard: SmartCardSpi): CardResponse
 
   /**
    * [Normative definition -- Terminal Card API 3.0, Transmit Card Request And Close
    * Channel](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#op_ProxyReaderApi_transmitCardRequestAndCloseChannel)
    *
-   * @throws ApduExchangeDurationExceededException
-   * @throws CardBrokenCommunicationException
-   * @throws ReaderBrokenCommunicationException
-   * @throws UnexpectedStatusWordException
+   * @throws InternalApduExchangeDurationExceededException
+   * @throws InternalCardCommunicationException
+   * @throws InternalReaderCommunicationException
+   * @throws InternalUnexpectedStatusWordException
    * @since 3.0.0
    */
   @Throws(
-      ApduExchangeDurationExceededException::class,
-      CardBrokenCommunicationException::class,
-      ReaderBrokenCommunicationException::class,
-      UnexpectedStatusWordException::class)
+      InternalApduExchangeDurationExceededException::class,
+      InternalCardCommunicationException::class,
+      InternalReaderCommunicationException::class,
+      InternalUnexpectedStatusWordException::class)
   public fun transmitCardRequestAndCloseChannel(
       cardRequest: CardRequest,
       multichannelSmartCard: MultichannelSmartCardSpi
@@ -63,10 +63,10 @@ public interface ProxyReaderApi {
    * [Normative definition -- Terminal Card API 3.0, Close
    * Channel](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#op_ProxyReaderApi_closeChannel)
    *
-   * @throws CardBrokenCommunicationException
-   * @throws ReaderBrokenCommunicationException
+   * @throws InternalCardCommunicationException
+   * @throws InternalReaderCommunicationException
    * @since 3.0.0
    */
-  @Throws(CardBrokenCommunicationException::class, ReaderBrokenCommunicationException::class)
+  @Throws(InternalCardCommunicationException::class, InternalReaderCommunicationException::class)
   public fun closeChannel(multichannelSmartCard: MultichannelSmartCardSpi)
 }

@@ -12,7 +12,7 @@
 package org.eclipse.keypop.card.spi
 
 import org.eclipse.keypop.card.CardSelectionResponse
-import org.eclipse.keypop.card.ParseException
+import org.eclipse.keypop.card.InternalUnparsableSelectionResponseException
 
 /**
  * [Normative definition -- Terminal Card API 3.0, Basic Card Selection Extension
@@ -25,9 +25,9 @@ public interface BasicCardSelectionExtensionSpi : CardSelectionExtensionSpi {
    * [Normative definition -- Terminal Card API 3.0,
    * Parse](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#op_BasicCardSelectionExtensionSpi_parse)
    *
-   * @throws ParseException
+   * @throws InternalUnparsableSelectionResponseException
    * @since 3.0.0
    */
-  @Throws(ParseException::class)
+  @Throws(InternalUnparsableSelectionResponseException::class)
   public fun parse(cardSelectionResponse: CardSelectionResponse): SmartCardSpi
 }

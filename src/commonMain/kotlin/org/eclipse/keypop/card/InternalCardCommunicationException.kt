@@ -14,11 +14,18 @@ package org.eclipse.keypop.card
 import kotlin.jvm.JvmOverloads
 
 /**
- * [Normative definition -- Terminal Card API 3.0,
- * Parse](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_Parse)
+ * [Normative definition -- Terminal Card API 3.0, Internal Card
+ * Communication](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_InternalCardCommunication)
  *
  * @since 3.0.0
  */
-public open class ParseException
+public open class InternalCardCommunicationException
 @JvmOverloads
-constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)
+constructor(
+    message: String,
+    /** @since 3.0.0 */
+    public val cardResponse: CardResponse?,
+    /** @since 3.0.0 */
+    public val isCardResponseComplete: Boolean,
+    cause: Throwable? = null
+) : RuntimeException(message, cause)

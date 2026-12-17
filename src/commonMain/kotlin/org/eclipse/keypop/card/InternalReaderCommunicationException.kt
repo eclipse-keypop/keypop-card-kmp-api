@@ -14,12 +14,12 @@ package org.eclipse.keypop.card
 import kotlin.jvm.JvmOverloads
 
 /**
- * [Normative definition -- Terminal Card API 3.0, APDU Exchange Duration
- * Exceeded](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_ApduExchangeDurationExceeded)
+ * [Normative definition -- Terminal Card API 3.0, Internal Reader
+ * Communication](https://docs.terminal-api.calypsonet.org/card/latest-3.0/#type_InternalReaderCommunication)
  *
  * @since 3.0.0
  */
-public open class ApduExchangeDurationExceededException
+public open class InternalReaderCommunicationException
 @JvmOverloads
 constructor(
     message: String,
